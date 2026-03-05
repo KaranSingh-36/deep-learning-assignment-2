@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project demonstrates **multiclass image classification using Convolutional Neural Networks (CNNs) and transfer learning**. The goal is to build a custom CNN model and compare its performance with a pretrained deep learning model.
+This project demonstrates **multiclass image classification using Convolutional Neural Networks (CNNs) and transfer learning**. The goal is to build a custom CNN model and compare its performance with a pretrained deep learning model
 
 The experiment highlights important deep learning concepts such as:
 
